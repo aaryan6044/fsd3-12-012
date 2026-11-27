@@ -1,418 +1,163 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Laptop Product Page</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-        }
-
-        body {
-            background: #f5f6fa;
-            color: #222;
-        }
-
-        /* Header */
-        header {
-            background: #111827;
-            color: white;
-            padding: 18px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        header h1 {
-            font-size: 25px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 25px;
-        }
-
-        /* Product Section */
-        .product-container {
-            max-width: 1200px;
-            margin: 50px auto;
-            padding: 30px;
-            background: white;
-            border-radius: 15px;
-            display: flex;
-            gap: 50px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-        }
-
-        /* Product Image */
-        .product-image {
-            width: 50%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            background: #f3f4f6;
-            border-radius: 15px;
-            padding: 40px;
-        }
-
-        .laptop {
-            width: 90%;
-            max-width: 500px;
-        }
-
-        /* Product Details */
-        .product-details {
-            width: 50%;
-        }
-
-        .product-details h2 {
-            font-size: 35px;
-            margin-bottom: 15px;
-        }
-
-        .rating {
-            color: #f59e0b;
-            margin-bottom: 20px;
-        }
-
-        .price {
-            font-size: 32px;
-            font-weight: bold;
-            margin: 15px 0;
-        }
-
-        .old-price {
-            text-decoration: line-through;
-            color: #888;
-            font-size: 18px;
-            margin-left: 10px;
-        }
-
-        .discount {
-            color: green;
-            font-weight: bold;
-        }
-
-        .description {
-            line-height: 1.6;
-            color: #555;
-            margin: 20px 0;
-        }
-
-        /* Specifications */
-        .specifications {
-            margin: 25px 0;
-        }
-
-        .specifications h3 {
-            margin-bottom: 12px;
-        }
-
-        .specifications p {
-            margin: 8px 0;
-        }
-
-        /* Buttons */
-        .quantity {
-            margin: 20px 0;
-        }
-
-        .quantity button {
-            padding: 8px 14px;
-            border: 1px solid #ccc;
-            background: white;
-            cursor: pointer;
-        }
-
-        .quantity span {
-            padding: 0 15px;
-        }
-
-        .buttons {
-            display: flex;
-            gap: 15px;
-        }
-
-        .buttons button {
-            padding: 15px 30px;
-            border: none;
-            border-radius: 8px;
-            font-size: 16px;
-            cursor: pointer;
-        }
-
-        .cart {
-            background: #f59e0b;
-            color: white;
-        }
-
-        .buy {
-            background: #2563eb;
-            color: white;
-        }
-
-        .buttons button:hover {
-            opacity: 0.85;
-        }
-
-        /* Features */
-        .features {
-            max-width: 1200px;
-            margin: 30px auto;
-            padding: 30px;
-        }
-
-        .features h2 {
-            text-align: center;
-            margin-bottom: 30px;
-        }
-
-        .feature-container {
-            display: flex;
-            gap: 20px;
-            justify-content: center;
-        }
-
-        .feature {
-            background: white;
-            padding: 25px;
-            border-radius: 10px;
-            text-align: center;
-            width: 220px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
-        }
-
-        .feature h3 {
-            margin-bottom: 10px;
-        }
-
-        /* Reviews */
-        .reviews {
-            max-width: 1200px;
-            margin: 30px auto 60px;
-            background: white;
-            padding: 30px;
-            border-radius: 15px;
-        }
-
-        .review {
-            border-bottom: 1px solid #ddd;
-            padding: 20px 0;
-        }
-
-        .review:last-child {
-            border-bottom: none;
-        }
-
-        /* Responsive */
-        @media (max-width: 800px) {
-            .product-container {
-                flex-direction: column;
-            }
-
-            .product-image,
-            .product-details {
-                width: 100%;
-            }
-
-            .feature-container {
-                flex-wrap: wrap;
-            }
-
-            nav {
-                display: none;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>FlashKart — Groceries in Minutes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;background:#f7f8f7;color:#151515}
+button,input{font:inherit}button{cursor:pointer;border:0}a{text-decoration:none;color:inherit}
+.top{background:#111;color:#fff;text-align:center;font-size:12px;padding:7px;font-weight:600}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #eee}
+.nav{height:72px;max-width:1250px;margin:auto;padding:0 20px;display:flex;align-items:center;gap:24px}
+.logo{font-size:26px;font-weight:800;letter-spacing:-1.5px;color:#18a957}.logo span{color:#111}
+.location{display:flex;align-items:center;gap:7px;min-width:180px;font-size:12px}
+.location b{display:block;font-size:13px}.location small{color:#777}
+.search{flex:1;position:relative}.search input{width:100%;padding:13px 18px 13px 43px;border:1px solid #e5e5e5;border-radius:12px;background:#f5f6f5;outline:0}
+.search input:focus{border-color:#18a957;background:#fff}.search i{position:absolute;left:15px;top:13px;font-style:normal;color:#777}
+.nav-actions{display:flex;align-items:center;gap:12px}.login{background:white;border:1px solid #ddd;padding:11px 15px;border-radius:10px}.cart-btn{background:#19a957;color:white;padding:12px 16px;border-radius:10px;font-weight:700;position:relative}
+.cart-count{position:absolute;top:-8px;right:-7px;background:#ff4b35;color:#fff;width:20px;height:20px;border-radius:50%;font-size:11px;display:grid;place-items:center}
+.hero{max-width:1250px;margin:18px auto;padding:0 20px}
+.hero-card{min-height:285px;border-radius:24px;padding:42px 50px;position:relative;overflow:hidden;background:linear-gradient(105deg,#e8fff1,#d8f8e5 55%,#c4f0d4)}
+.hero h1{font-size:44px;line-height:1.05;letter-spacing:-2px;max-width:480px}.hero p{margin:14px 0 24px;color:#4f6657;max-width:450px}
+.shop{background:#111;color:#fff;padding:13px 20px;border-radius:11px;font-weight:700}
+.hero-art{position:absolute;right:5%;bottom:-35px;font-size:150px;filter:drop-shadow(0 15px 20px #65b98255);animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(2deg)}}
+.section{max-width:1250px;margin:35px auto;padding:0 20px}.section h2{font-size:22px;margin-bottom:18px}
+.categories{display:flex;gap:13px;overflow:auto;padding-bottom:5px}.cat{min-width:105px;background:#fff;border:1px solid #eee;border-radius:16px;padding:12px;text-align:center;transition:.25s}.cat:hover{transform:translateY(-4px);border-color:#a7dfbd}.cat-icon{font-size:34px;background:#f1f8f3;border-radius:12px;padding:9px;margin-bottom:8px}.cat span{font-size:12px;font-weight:600}
+.offer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:15px}.offer{border-radius:18px;padding:23px;min-height:155px;overflow:hidden;position:relative}.offer h3{font-size:21px;max-width:180px}.offer p{font-size:12px;margin-top:8px;color:#555}.offer b{display:inline-block;margin-top:16px;background:#111;color:white;padding:7px 10px;border-radius:7px;font-size:11px}.o1{background:#fff0b9}.o2{background:#dff4ff}.o3{background:#ffe0e7}
+.products{display:grid;grid-template-columns:repeat(5,1fr);gap:13px}
+.product{background:#fff;border:1px solid #eee;border-radius:16px;padding:12px;position:relative;transition:.3s;overflow:hidden}.product:hover{transform:translateY(-5px);box-shadow:0 12px 30px #0000000b}
+.product-img{height:145px;background:#f7f7f7;border-radius:12px;display:grid;place-items:center;position:relative;overflow:hidden}.product-img img{width:100%;height:100%;object-fit:cover;transition:.35s}.product:hover .product-img img{transform:scale(1.06)}
+.badge{position:absolute;top:8px;left:8px;background:#168d4a;color:#fff;padding:4px 6px;border-radius:5px;font-size:9px;font-weight:700}
+.product h3{font-size:13px;margin:12px 0 4px}.sub{font-size:10px;color:#888}.bottom{display:flex;align-items:center;justify-content:space-between;margin-top:12px}.price{font-weight:800;font-size:14px}.old{text-decoration:line-through;color:#999;font-size:10px;margin-left:3px}
+.add{background:#eafff1;color:#108344;border:1px solid #9cdbb5;padding:7px 13px;border-radius:8px;font-weight:800;font-size:12px}.add:hover{background:#18a957;color:#fff}
+.qty{display:flex;align-items:center;gap:9px;background:#18a957;color:#fff;border-radius:8px;padding:5px 7px;font-weight:700;font-size:12px}.qty button{background:transparent;color:#fff;font-size:17px;width:17px}
+.empty{grid-column:1/-1;text-align:center;color:#777;padding:35px}
+footer{margin-top:60px;background:#111;color:#aaa;padding:45px 20px}.footer-inner{max-width:1250px;margin:auto;display:flex;justify-content:space-between;gap:30px}.footer-logo{color:#fff;font-size:22px;font-weight:800}.footer-inner p{font-size:12px;margin-top:8px}
+.overlay{display:none;position:fixed;inset:0;background:#0006;z-index:100}.overlay.show{display:block}
+.cart-panel{position:fixed;right:0;top:0;height:100%;width:min(410px,100%);background:#fff;z-index:101;transform:translateX(100%);transition:.35s;padding:24px;display:flex;flex-direction:column}.cart-panel.open{transform:translateX(0)}
+.cart-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee;padding-bottom:18px}.close{font-size:24px;background:#f2f2f2;border-radius:50%;width:35px;height:35px}
+.cart-items{flex:1;overflow:auto;padding:15px 0}.cart-item{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #eee}.cart-emoji{width:50px;height:50px;background:#f6f6f6;border-radius:10px;display:grid;place-items:center;overflow:hidden}.cart-emoji img{width:100%;height:100%;object-fit:cover}.ci{flex:1}.ci b{font-size:13px}.ci small{display:block;color:#888;margin-top:4px}.cart-total{border-top:1px solid #eee;padding-top:18px}.total-row{display:flex;justify-content:space-between;font-weight:800;font-size:17px;margin-bottom:15px}.checkout{width:100%;background:#18a957;color:#fff;padding:14px;border-radius:11px;font-weight:800}
+.toast{position:fixed;left:50%;bottom:25px;transform:translate(-50%,20px);background:#111;color:#fff;padding:12px 18px;border-radius:10px;font-size:13px;opacity:0;pointer-events:none;z-index:200;transition:.3s}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.products{grid-template-columns:repeat(3,1fr)}.offer-grid{grid-template-columns:1fr 1fr}.offer:first-child{grid-column:1/-1}.location{display:none}}
+@media(max-width:620px){.nav{height:64px;gap:10px}.logo{font-size:21px}.login{display:none}.nav-actions{gap:5px}.search input{padding-left:35px}.hero-card{padding:30px 25px;min-height:300px}.hero h1{font-size:35px}.hero-art{font-size:100px;right:4%;bottom:-5px;opacity:.45}.products{grid-template-columns:repeat(2,1fr)}.offer-grid{grid-template-columns:1fr}.offer:first-child{grid-column:auto}.footer-inner{flex-direction:column}.section{margin-top:27px}}
+</style>
 </head>
-
 <body>
+<div class="top">⚡ FREE DELIVERY on orders above ₹199 · Delivered in minutes</div>
+<header>
+<div class="nav">
+<a class="logo" href="#">flash<span>kart</span></a>
+<div class="location">📍 <div><b>Ghaziabad</b><small>Home • Select location</small></div></div>
+<div class="search"><i>⌕</i><input id="search" placeholder="Search for milk, fruits, snacks & more..."></div>
+<div class="nav-actions"><button class="login">Login</button><button class="cart-btn" onclick="openCart()">🛒 Cart <span class="cart-count" id="count">0</span></button></div>
+</div>
+</header>
 
-    <!-- Header -->
-    <header>
-        <h1>TechStore</h1>
+<main>
+<div class="hero">
+<div class="hero-card">
+<div><h1>Groceries delivered <span style="color:#13954b">in minutes.</span></h1><p>Fresh essentials, snacks, beverages and everything you need — delivered fast to your doorstep.</p><button class="shop" onclick="document.getElementById('products').scrollIntoView()">Start shopping →</button></div>
+<div class="hero-art">🛍️</div>
+</div>
+</div>
 
-        <nav>
-            <a href="#">Home</a>
-            <a href="#">Laptops</a>
-            <a href="#">Accessories</a>
-            <a href="#">Contact</a>
-        </nav>
-    </header>
+<section class="section"><h2>Shop by category</h2>
+<div class="categories">
+<div class="cat" onclick="filterCat('Fruits')"><div class="cat-icon">🍎</div><span>Fruits</span></div>
+<div class="cat" onclick="filterCat('Vegetables')"><div class="cat-icon">🥦</div><span>Vegetables</span></div>
+<div class="cat" onclick="filterCat('Dairy')"><div class="cat-icon">🥛</div><span>Dairy</span></div>
+<div class="cat" onclick="filterCat('Snacks')"><div class="cat-icon">🍿</div><span>Snacks</span></div>
+<div class="cat" onclick="filterCat('Beverages')"><div class="cat-icon">🥤</div><span>Beverages</span></div>
+<div class="cat" onclick="filterCat('Bakery')"><div class="cat-icon">🍞</div><span>Bakery</span></div>
+<div class="cat" onclick="filterCat('Personal Care')"><div class="cat-icon">🧴</div><span>Personal Care</span></div>
+</div></section>
 
+<section class="section"><h2>Deals you'll love</h2>
+<div class="offer-grid">
+<div class="offer o1"><h3>Fresh picks<br>at fresh prices.</h3><p>Get up to 30% off on fruits & vegetables.</p><b>SHOP NOW →</b></div>
+<div class="offer o2"><h3>Milk & dairy</h3><p>Daily essentials starting ₹29</p><b>EXPLORE</b></div>
+<div class="offer o3"><h3>Snack attack!</h3><p>Buy 2 & save more.</p><b>GRAB DEAL</b></div>
+</div></section>
 
-    <!-- Product -->
-    <section class="product-container">
+<section class="section" id="products"><h2 id="productTitle">Popular near you</h2><p style="font-size:12px;color:#888;margin:-10px 0 16px">32 fresh picks • Real product photography • Fast delivery</p><div class="products" id="productGrid"></div></section>
+</main>
 
-        <div class="product-image">
-            <!-- Laptop visual -->
-            <svg class="laptop" viewBox="0 0 600 400">
-                <rect x="100" y="40" width="400" height="270"
-                      rx="15" fill="#222"/>
-                <rect x="120" y="60" width="360" height="230"
-                      fill="#60a5fa"/>
-                <circle cx="300" cy="175" r="45" fill="#93c5fd"/>
-                <path d="M50 320 L550 320 L590 350 L10 350 Z"
-                      fill="#555"/>
-                <rect x="250" y="325" width="100" height="10"
-                      rx="5" fill="#777"/>
-            </svg>
-        </div>
+<footer><div class="footer-inner"><div><div class="footer-logo">flashkart</div><p>Fast groceries. Fresh life.</p></div><p>© 2026 FlashKart · Made for a demo experience</p></div></footer>
 
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+<aside class="cart-panel" id="cart">
+<div class="cart-head"><h2>Your Cart</h2><button class="close" onclick="closeCart()">×</button></div>
+<div class="cart-items" id="cartItems"></div>
+<div class="cart-total"><div class="total-row"><span>Total</span><span id="total">₹0</span></div><button class="checkout" onclick="checkout()">Proceed to checkout →</button></div>
+</aside>
+<div class="toast" id="toast"></div>
 
-        <div class="product-details">
+<script>
+const products=[
+{id:1,name:"Fresh Bananas",sub:"1 kg • Farm fresh",price:49,old:59,cat:"Fruits",img:"https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=500&q=85"},
+{id:2,name:"Red Apples",sub:"4 pcs • Premium",price:129,old:159,cat:"Fruits",img:"https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=500&q=85"},
+{id:3,name:"Fresh Broccoli",sub:"1 pc • 250g",price:55,old:70,cat:"Vegetables",img:"https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?auto=format&fit=crop&w=500&q=85"},
+{id:4,name:"Tomatoes",sub:"1 kg • Local",price:39,old:49,cat:"Vegetables",img:"https://images.unsplash.com/photo-1546094096-0df4bcaaa337?auto=format&fit=crop&w=500&q=85"},
+{id:5,name:"Full Cream Milk",sub:"1 L • Fresh",price:68,old:72,cat:"Dairy",img:"https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=500&q=85"},
+{id:6,name:"Greek Yogurt",sub:"400 g • Protein",price:99,old:125,cat:"Dairy",img:"https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=500&q=85"},
+{id:7,name:"Potato Chips",sub:"120 g • Classic",price:30,old:35,cat:"Snacks",img:"https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&fit=crop&w=500&q=85"},
+{id:8,name:"Chocolate Cookies",sub:"200 g • Crunchy",price:75,old:90,cat:"Snacks",img:"https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=500&q=85"},
+{id:9,name:"Orange Juice",sub:"1 L • Chilled",price:110,old:130,cat:"Beverages",img:"https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=500&q=85"},
+{id:10,name:"Cold Coffee",sub:"250 ml • Chilled",price:55,old:65,cat:"Beverages",img:"https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=500&q=85"},
+{id:11,name:"Brown Bread",sub:"400 g • Whole wheat",price:45,old:50,cat:"Bakery",img:"https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=500&q=85"},
+{id:12,name:"Fresh Avocado",sub:"2 pcs • Creamy",price:149,old:180,cat:"Fruits",img:"https://images.unsplash.com/photo-1519162808019-7de1683fa2ad?auto=format&fit=crop&w=500&q=85"},
+{id:13,name:"Strawberries",sub:"250 g • Fresh",price:99,old:130,cat:"Fruits",img:"https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=500&q=85"},
+{id:14,name:"Green Grapes",sub:"500 g • Seedless",price:89,old:110,cat:"Fruits",img:"https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=500&q=85"},
+{id:15,name:"Oranges",sub:"1 kg • Juicy",price:79,old:95,cat:"Fruits",img:"https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=500&q=85"},
+{id:16,name:"Carrots",sub:"500 g • Crunchy",price:35,old:45,cat:"Vegetables",img:"https://images.unsplash.com/photo-1445282768818-728615cc910a?auto=format&fit=crop&w=500&q=85"},
+{id:17,name:"Capsicum",sub:"500 g • Green",price:59,old:75,cat:"Vegetables",img:"https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?auto=format&fit=crop&w=500&q=85"},
+{id:18,name:"Potatoes",sub:"2 kg • Farm fresh",price:69,old:85,cat:"Vegetables",img:"https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=500&q=85"},
+{id:19,name:"Farm Eggs",sub:"6 pcs • Protein",price:72,old:84,cat:"Dairy",img:"https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=500&q=85"},
+{id:20,name:"Cheddar Cheese",sub:"200 g • Slices",price:145,old:165,cat:"Dairy",img:"https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=500&q=85"},
+{id:21,name:"Butter",sub:"100 g • Salted",price:58,old:65,cat:"Dairy",img:"https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=500&q=85"},
+{id:22,name:"Dark Chocolate",sub:"100 g • 70% cocoa",price:120,old:140,cat:"Snacks",img:"https://images.unsplash.com/photo-1575377427642-087cf684f29d?auto=format&fit=crop&w=500&q=85"},
+{id:23,name:"Mixed Nuts",sub:"200 g • Roasted",price:199,old:230,cat:"Snacks",img:"https://images.unsplash.com/photo-1599599810769-bcde5a160d32?auto=format&fit=crop&w=500&q=85"},
+{id:24,name:"Popcorn",sub:"90 g • Movie night",price:45,old:55,cat:"Snacks",img:"https://images.unsplash.com/photo-1585647347384-2593bc35786b?auto=format&fit=crop&w=500&q=85"},
+{id:25,name:"Sparkling Water",sub:"750 ml • Chilled",price:49,old:60,cat:"Beverages",img:"https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=500&q=85"},
+{id:26,name:"Lemon Drink",sub:"500 ml • Refreshing",price:40,old:50,cat:"Beverages",img:"https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=500&q=85"},
+{id:27,name:"Croissant",sub:"2 pcs • Butter",price:89,old:110,cat:"Bakery",img:"https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=500&q=85"},
+{id:28,name:"Baguette",sub:"1 pc • Fresh baked",price:65,old:75,cat:"Bakery",img:"https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=500&q=85"},
+{id:29,name:"Face Wash",sub:"100 ml • Gentle",price:179,old:210,cat:"Personal Care",img:"https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=500&q=85"},
+{id:30,name:"Hand Wash",sub:"250 ml • Fresh",price:99,old:125,cat:"Personal Care",img:"https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=500&q=85"},
+{id:31,name:"Shampoo",sub:"340 ml • Care",price:189,old:220,cat:"Personal Care",img:"https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=500&q=85"},
+{id:32,name:"Toothpaste",sub:"150 g • Fresh mint",price:95,old:110,cat:"Personal Care",img:"https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=500&q=85"}
+];
+let cart={};let active="All";
+const grid=document.getElementById("productGrid"),search=document.getElementById("search");
 
-            <h2>UltraBook Pro 15</h2>
+function render(){
+ let q=search.value.toLowerCase();
+ let list=products.filter(p=>(active==="All"||p.cat===active)&&(p.name+" "+p.sub+" "+p.cat).toLowerCase().includes(q));
+ grid.innerHTML=list.length?list.map(p=>{
+  const n=cart[p.id]||0;
+  return `<article class="product"><div class="product-img"><span class="badge">FAST</span><img src="${p.img}" alt="${p.name}" loading="lazy"></div><h3>${p.name}</h3><div class="sub">${p.sub}</div><div class="bottom"><div class="price">₹${p.price}<span class="old">₹${p.old}</span></div>${n?`<div class="qty"><button onclick="change(${p.id},-1)">−</button>${n}<button onclick="change(${p.id},1)">+</button></div>`:`<button class="add" onclick="change(${p.id},1)">ADD</button>`}</div></article>`
+ }).join(""):`<div class="empty">No products found. Try another search.</div>`;
+ updateCart();
+}
+function change(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];render();showToast(d>0?"Added to cart":"Removed from cart")}
+function filterCat(c){active=c;document.getElementById("productTitle").textContent=c+" near you";render();document.getElementById("products").scrollIntoView({behavior:"smooth"})}
+search.addEventListener("input",render);
 
-            <div class="rating">
-                ★★★★★
-                <span style="color:#555;"> 4.8 (245 Reviews)</span>
-            </div>
-
-            <div class="price">
-                ₹69,999
-                <span class="old-price">₹84,999</span>
-            </div>
-
-            <span class="discount">17% OFF</span>
-
-            <p class="description">
-                Experience powerful performance and stunning visuals
-                with the UltraBook Pro 15. Perfect for students,
-                professionals, programming, gaming and everyday use.
-            </p>
-
-
-            <div class="specifications">
-                <h3>Specifications</h3>
-
-                <p><b>Processor:</b> Intel Core i7 13th Gen</p>
-                <p><b>RAM:</b> 16 GB DDR5</p>
-                <p><b>Storage:</b> 512 GB SSD</p>
-                <p><b>Display:</b> 15.6" Full HD</p>
-                <p><b>Graphics:</b> NVIDIA RTX 4050</p>
-                <p><b>Battery:</b> Up to 10 Hours</p>
-            </div>
-
-
-            <div class="quantity">
-                <b>Quantity:</b>
-
-                <button onclick="decrease()">−</button>
-
-                <span id="quantity">1</span>
-
-                <button onclick="increase()">+</button>
-            </div>
-
-
-            <div class="buttons">
-                <button class="cart" onclick="addCart()">
-                    Add to Cart
-                </button>
-
-                <button class="buy" onclick="buyNow()">
-                    Buy Now
-                </button>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Features -->
-    <section class="features">
-
-        <h2>Why Buy This Laptop?</h2>
-
-        <div class="feature-container">
-
-            <div class="feature">
-                <h3>⚡ Powerful</h3>
-                <p>Fast processor for smooth multitasking.</p>
-            </div>
-
-            <div class="feature">
-                <h3>💾 Fast SSD</h3>
-                <p>512GB SSD for quick boot and loading.</p>
-            </div>
-
-            <div class="feature">
-                <h3>🎮 Gaming</h3>
-                <p>RTX graphics for gaming and creative work.</p>
-            </div>
-
-            <div class="feature">
-                <h3>🔋 Long Battery</h3>
-                <p>Enjoy up to 10 hours of battery life.</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Reviews -->
-    <section class="reviews">
-
-        <h2>Customer Reviews</h2>
-
-        <div class="review">
-            <h3>Rahul ⭐⭐⭐⭐⭐</h3>
-            <p>
-                Excellent laptop. Very fast and the display looks amazing.
-            </p>
-        </div>
-
-        <div class="review">
-            <h3>Aditya ⭐⭐⭐⭐⭐</h3>
-            <p>
-                Great performance for programming and gaming.
-            </p>
-        </div>
-
-        <div class="review">
-            <h3>Rohan ⭐⭐⭐⭐</h3>
-            <p>
-                Good laptop for the price. Battery backup is also decent.
-            </p>
-        </div>
-
-    </section>
-
-
-    <script>
-
-        let quantity = 1;
-
-        function increase() {
-            quantity++;
-            document.getElementById("quantity").innerText = quantity;
-        }
-
-        function decrease() {
-            if (quantity > 1) {
-                quantity--;
-                document.getElementById("quantity").innerText = quantity;
-            }
-        }
-
-        function addCart() {
-            alert(quantity + " laptop(s) added to cart!");
-        }
-
-        function buyNow() {
-            alert("Proceeding to checkout...");
-        }
-
-    </script>
-
+function updateCart(){
+ let ids=Object.keys(cart),count=ids.reduce((s,id)=>s+cart[id],0),total=ids.reduce((s,id)=>s+cart[id]*products.find(p=>p.id==id).price,0);
+ document.getElementById("count").textContent=count;document.getElementById("total").textContent="₹"+total;
+ const box=document.getElementById("cartItems");
+ box.innerHTML=ids.length?ids.map(id=>{let p=products.find(x=>x.id==id);return `<div class="cart-item"><div class="cart-emoji"><img src="${p.img}" alt="${p.name}"></div><div class="ci"><b>${p.name}</b><small>₹${p.price} × ${cart[id]}</small></div><div class="qty"><button onclick="change(${p.id},-1)">−</button>${cart[id]}<button onclick="change(${p.id},1)">+</button></div></div>`}).join(""):`<div class="empty">🛒<br><br>Your cart is empty.<br>Add something delicious!</div>`;
+}
+function openCart(){document.getElementById("cart").classList.add("open");document.getElementById("overlay").classList.add("show")}
+function closeCart(){document.getElementById("cart").classList.remove("open");document.getElementById("overlay").classList.remove("show")}
+function checkout(){if(!Object.keys(cart).length)return showToast("Your cart is empty");showToast("Demo checkout — order ready!");}
+let timer;function showToast(t){const x=document.getElementById("toast");x.textContent=t;x.classList.add("show");clearTimeout(timer);timer=setTimeout(()=>x.classList.remove("show"),1800)}
+render();
+</script>
 </body>
 </html>

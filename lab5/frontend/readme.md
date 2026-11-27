@@ -1,41 +1,23 @@
-#Express
+# Creating a react Sample App
+- run the command npm create vite@latest
+- change the title of the index.html, the whole page resets
+- inside the main.jsx->createRoot(document.getElementById('root')).render(   
+    <App />
+)
 
-## Steps
-1. create project folder
-2. create two folder (frontend , backend) in root (lab5)
-3. open terminal and reach to backend by 
+# React Components
 
-   ```
-   cd lab5
-   cd backend
-   ```
+1. js function that must return html contents
+2. file must be saved with .jsx
+3. filename must start with capital letter eg. App,
+Book, User, Product, ProductList
+4. component must be render as html tags 
+eg <App/> </Book>, <User/> <Product/> <ProductList/>
+5. must be closed during rendering
 
-4. type 'npm intit -y'
-5. install nodemon 'npm i nodemon -d'
-6. install express 'npm i express'
-7. update backend/package.json
-    - change tpe 'type:"module"'
-    - change script
-
-       ```
-       script:{
-        "start": "node app.js",
-            "dev":"nodemon prg1.js"
-          }
-         ```
-8. add `lab5/backend/node_modules` to .gitignore
-9. create `prg1.js` in backend
-10. write the script below to start express server
-     
-     ```
-     import express from 'express';
-
-      const app = express();
-
-     app.get("/", (req, res) => {
-        res.send("Hello Express");
-       });
-
-      app.listen(4444, ()=>console.log('prg1 is running at 4444'));
-
-      ```
+## Hooks 
+UseState- it will return two state 
+1. variable
+2. function
+The function can be used to update the variable value.
+It is a function that is available in react and it takes default value of variable.

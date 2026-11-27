@@ -39,3 +39,7 @@
       app.listen(4444, ()=>console.log('prg1 is running at 4444'));
 
       ```
+
+
+      used state (hook) will reture 
+      1. variable , a function - the fuction can be used to update the variable value , it is a function that is abvailba in react and it takes default value of variable  
