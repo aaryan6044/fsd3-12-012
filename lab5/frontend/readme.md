@@ -21,3 +21,15 @@ UseState- it will return two state
 2. function
 The function can be used to update the variable value.
 It is a function that is available in react and it takes default value of variable.
+## use state
+
+1. it is the function of react package that eill mamnage page state
+2. state means update on page (html) of anything likke button click , validation error , variable value change etc
+3. it returns two things 
+- variable 
+- function
+
+##useEffect
+1. it is the fun that will automaticcally execute some code after page load 
+2 it also contains a dependency array that will tell how many times useEffect will execute 
+3. if it is blanck it execute only one 
